@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'); /* Importa a fonte Poppins do Google Fonts para uso no site */
+
+:root {
+  --primary-color: #6C5CE7; /* Cor roxa principal inspirada no Disney */
+  --secondary-color: #0984e3; /* Cor azul secundária */
+  --background-dark: #0c0c0c; /* Cor de fundo escuro */
+  --text-white: #ffffff; /* Cor do texto branco */
+  --text-gray: #b3b3b3; /* Cor do texto cinza */
+  --hover-scale: 1.05; /* Fator de escala para efeitos de hover */
+}
+
+* {
+  margin: 0; /* Remove margens padrão de todos os elementos */
+  padding: 0; /* Remove preenchimentos padrão de todos os elementos */
+  box-sizing: border-box; /* Inclui padding e border na largura/altura total */
+}
+
+body {
+  font-family: 'Poppins', sans-serif; /* Define a família de fontes para o corpo da página */
+  background-color: var(--background-dark); /* Define a cor de fundo do corpo */
+  color: var(--text-white); /* Define a cor do texto no corpo */
+  height: 100vh; /* Define a altura como 100% da viewport */
+  display: flex; /* Usa flexbox para layout */
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center; /* Centraliza verticalmente */
+  overflow: hidden; /* Esconde overflow para evitar barras de rolagem */
+}
+
+main {
+  text-align: center; /* Centraliza o texto dentro do main */
+  max-width: 1200px; /* Define largura máxima */
+  padding: 2rem; /* Adiciona preenchimento interno */
+}
+
+h1 {
+  font-size: 3rem; /* Define o tamanho da fonte do título */
+  font-weight: 600; /* Define o peso da fonte (semi-negrito) */
+  margin-bottom: 3rem; /* Adiciona margem inferior */
+  color: var(--text-white); /* Define a cor do texto */
+}
+
+.profiles {
+  display: flex; /* Usa flexbox para o layout dos perfis */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+  gap: 2rem; /* Define o espaço entre os itens */
+  flex-wrap: wrap; /* Permite quebra de linha se necessário */
+  list-style: none; /* Remove marcadores de lista */
+  padding: 0; /* Remove preenchimento padrão */
+  margin: 0; /* Remove margem padrão */
+}
+
+.profiles ol {
+  list-style: none; /* Remove numeração da lista ordenada */
+  padding: 0; /* Remove preenchimento */
+  margin: 0; /* Remove margem */
+  display: flex; /* Mantém flex para layout */
+  justify-content: center; /* Centraliza */
+  gap: 2rem; /* Espaço entre itens aumentado */
+  flex-wrap: wrap; /* Quebra de linha */
+}
+
+.profiles li {
+  list-style: none; /* Remove marcadores de item de lista */
+}
+
+.profile {
+  text-decoration: none; /* Remove sublinhado dos links */
+  color: var(--text-white); /* Define a cor do texto dos links */
+  transition: transform 0.3s ease; /* Adiciona transição suave para transformações */
+}
+
+.profile:hover {
+  transform: scale(var(--hover-scale)); /* Aumenta o tamanho no hover */
+}
+
+.profile figure {
+  display: flex; /* Usa flexbox para o figure */
+  flex-direction: column; /* Organiza itens em coluna */
+  align-items: center; /* Centraliza itens horizontalmente */
+}
+
+.profile img {
+  width: 150px; /* Define a largura da imagem */
+  height: 150px; /* Define a altura da imagem */
+  border-radius: 50%; /* Torna a imagem circular */
+  border: 3px solid transparent; /* Adiciona borda transparente */
+  transition: border-color 0.3s ease; /* Transição para mudança de cor da borda */
+}
+
+.profile:hover img {
+  border-color: var(--primary-color); /* Muda a cor da borda no hover */
+}
+
+.profile figcaption {
+  margin-top: 1rem; /* Adiciona margem superior */
+  font-size: 1.2rem; /* Define o tamanho da fonte */
+  font-weight: 500; /* Define o peso da fonte */
+  color: var(--text-gray); /* Define a cor do texto */
+}
+
+.profile:hover figcaption {
+  color: var(--text-white); /* Muda a cor no hover */
+}
+
+.stars {
+  position: fixed; /* Posiciona fixo na viewport */
+  top: 0; /* Alinha ao topo */
+  left: 0; /* Alinha à esquerda */
+  width: 100%; /* Largura total */
+  height: 100%; /* Altura total */
+  z-index: -1; /* Coloca atrás do conteúdo */
+  overflow: hidden; /* Esconde overflow */
+}
+
+.star {
+  position: absolute; /* Posiciona absolutamente */
+  background: var(--text-white); /* Cor de fundo branca */
+  border-radius: 50%; /* Torna circular */
+  animation: fall linear infinite; /* Aplica animação de queda infinita */
+}
+
+.star:nth-child(1) {
+  width: 2px; /* Largura da estrela */
+  height: 2px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 10%; /* Posição horizontal */
+  animation-duration: 10s; /* Duração da animação */
+  animation-delay: 0s; /* Atraso inicial */
+}
+
+.star:nth-child(2) {
+  width: 3px; /* Largura da estrela */
+  height: 3px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 20%; /* Posição horizontal */
+  animation-duration: 12s; /* Duração da animação */
+  animation-delay: 2s; /* Atraso inicial */
+}
+
+.star:nth-child(3) {
+  width: 1px; /* Largura da estrela */
+  height: 1px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 30%; /* Posição horizontal */
+  animation-duration: 8s; /* Duração da animação */
+  animation-delay: 4s; /* Atraso inicial */
+}
+
+.star:nth-child(4) {
+  width: 2px; /* Largura da estrela */
+  height: 2px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 40%; /* Posição horizontal */
+  animation-duration: 15s; /* Duração da animação */
+  animation-delay: 1s; /* Atraso inicial */
+}
+
+.star:nth-child(5) {
+  width: 3px; /* Largura da estrela */
+  height: 3px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 50%; /* Posição horizontal */
+  animation-duration: 10s; /* Duração da animação */
+  animation-delay: 3s; /* Atraso inicial */
+}
+
+.star:nth-child(6) {
+  width: 1px; /* Largura da estrela */
+  height: 1px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 60%; /* Posição horizontal */
+  animation-duration: 12s; /* Duração da animação */
+  animation-delay: 5s; /* Atraso inicial */
+}
+
+.star:nth-child(7) {
+  width: 2px; /* Largura da estrela */
+  height: 2px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 70%; /* Posição horizontal */
+  animation-duration: 8s; /* Duração da animação */
+  animation-delay: 0.5s; /* Atraso inicial */
+}
+
+.star:nth-child(8) {
+  width: 3px; /* Largura da estrela */
+  height: 3px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 80%; /* Posição horizontal */
+  animation-duration: 14s; /* Duração da animação */
+  animation-delay: 2.5s; /* Atraso inicial */
+}
+
+.star:nth-child(9) {
+  width: 1px; /* Largura da estrela */
+  height: 1px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 90%; /* Posição horizontal */
+  animation-duration: 11s; /* Duração da animação */
+  animation-delay: 1.5s; /* Atraso inicial */
+}
+
+.star:nth-child(10) {
+  width: 2px; /* Largura da estrela */
+  height: 2px; /* Altura da estrela */
+  top: -10px; /* Posição inicial acima da tela */
+  left: 100%; /* Posição horizontal */
+  animation-duration: 9s; /* Duração da animação */
+  animation-delay: 4.5s; /* Atraso inicial */
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10px) translateX(0); /* Posição inicial da animação */
+    opacity: 1; /* Opacidade inicial */
+  }
+  100% {
+    transform: translateY(100vh) translateX(-100px); /* Posição final da animação */
+    opacity: 0; /* Opacidade final */
+  }
+}
+
+/* Botão de alternância de tema */
+#theme-toggle {
+  position: fixed; /* Posiciona fixo na tela */
+  top: 20px; /* Distância do topo */
+  right: 20px; /* Distância da direita */
+  background: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente */
+  color: var(--text-white); /* Cor do texto */
+  border: none; /* Remove borda */
+  border-radius: 50%; /* Torna circular */
+  width: 50px; /* Largura */
+  height: 50px; /* Altura */
+  font-size: 1.5rem; /* Tamanho da fonte */
+  cursor: pointer; /* Cursor de ponteiro */
+  z-index: 1000; /* Z-index alto para ficar acima */
+  transition: background 0.3s ease; /* Transição suave */
+}
+
+#theme-toggle:hover {
+  background: rgba(0, 0, 0, 0.8); /* Fundo mais escuro no hover */
+}
+
+/* Modo claro */
+.light-mode {
+  --background-dark: #ffffff; /* Fundo branco */
+  --text-white: #000000; /* Texto preto */
+  --text-gray: #666666; /* Cinza escuro */
+}
+
+.light-mode body {
+  background-color: var(--background-dark); /* Aplica fundo branco */
+  color: var(--text-white); /* Aplica cor do texto */
+}
+
+.light-mode .star {
+  background: var(--text-white); /* Estrelas pretas no modo claro */
+}
+
+.light-mode #theme-toggle {
+  background: rgba(255, 255, 255, 0.5); /* Fundo semi-transparente branco */
+  color: var(--text-white); /* Cor do texto */
+}
+
+.light-mode #theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.8); /* Fundo mais claro no hover */
+}
+
+/* Responsividade para tablets (largura máxima 768px) */
+@media (max-width: 768px) {
+  main {
+    padding: 1.5rem; /* Reduz preenchimento para tablets */
+  }
+
+  h1 {
+    font-size: 2.5rem; /* Reduz tamanho da fonte do título */
+    margin-bottom: 2rem; /* Reduz margem inferior */
+  }
+
+  .profiles {
+    gap: 1.5rem; /* Reduz espaço entre perfis */
+  }
+
+  .profile img {
+    width: 120px; /* Reduz largura da imagem */
+    height: 120px; /* Reduz altura da imagem */
+  }
+
+  .profile figcaption {
+    font-size: 1rem; /* Reduz tamanho da fonte da legenda */
+  }
+}
+
+/* Responsividade para dispositivos móveis (largura máxima 480px) */
+@media (max-width: 480px) {
+  main {
+    padding: 1rem; /* Reduz ainda mais o preenchimento */
+  }
+
+  h1 {
+    font-size: 2rem; /* Reduz tamanho da fonte para mobile */
+    margin-bottom: 1.5rem; /* Reduz margem */
+  }
+
+  .profiles {
+    gap: 1rem; /* Reduz espaço entre perfis */
+    flex-direction: row; /* Mantém em linha para duas colunas */
+    justify-content: center; /* Centraliza os itens */
+  }
+
+  .profile img {
+    width: 100px; /* Reduz tamanho da imagem para mobile */
+    height: 100px; /* Reduz altura */
+  }
+
+  .profile figcaption {
+    font-size: 0.9rem; /* Reduz fonte da legenda */
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html> <!--Manual que é lido pelo usuário-->
+<html lang="pt-BR">
+<head> <!--Configurações para o navegador; características-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney+</title>
+    <link rel="stylesheet" href="styles.css"> <!--Link para o arquivo de estilos-->
+</head>
+<body> <!--Parte visível do documento-->
+    <button id="theme-toggle" aria-label="Alternar tema">🌙</button>
+    <div class="stars">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+    <main>
+        <h1>Quem está assistindo?</h1>
+        <section aria-label="Perfis disponíveis">
+            <ul class="profiles">
+                <ol>
+                    <li>
+                        <a href="./catalogo/catalogo.html" class="profile">
+                            <figure>
+                                <img src="./imagens/perfil1.png" alt="Perfil 1">
+                                <figcaption>Augusto</figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./catalogo/catalogo.html" class="profile">
+                            <figure>
+                                <img src="./imagens/perfil2.jpg" alt="Perfil 2">
+                                <figcaption>Ceci</figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./catalogo/catalogo.html" class="profile">
+                            <figure>
+                                <img src="./imagens/perfil3.webp" alt="Perfil 3">
+                                <figcaption>Diego</figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="profile">
+                            <figure>
+                                <img src="./imagens/perfil4.webp" alt="Perfil 4">
+                                <figcaption>Alice</figcaption>
+                            </figure>
+                        </a>
+                    </li>
+                </ol>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
